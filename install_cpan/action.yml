@@ -1,0 +1,24 @@
+---
+name: "Install cpan & cpanminus"
+author: "Jake Deery <jake.deery@openfifth.co.uk>"
+description: "Installs cpan and cpanminus and configures it for Modern::Perl"
+runs:
+  using: "composite"
+  steps:
+    - shell: bash
+      run: |
+        set -ex
+
+        export DEBIAN_FRONTEND=noninteractive
+        export PERL_MM_USE_DEFAULT=1
+
+        apt update
+        apt install -y --no-install-recommends \
+            build-essential \
+            cpanminus \
+            curl \
+            file \
+            perl \
+            perl-doc
+
+        cpan -i Modern::Perl
