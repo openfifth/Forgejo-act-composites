@@ -11,7 +11,7 @@ runs:
         export DEBIAN_FRONTEND=noninteractive
 
         apt update
-        apt install -y --no-install-recommends curl gawk git perl perl-doc
+        apt install -y --no-install-recommends curl gawk git libmodern-perl-perl perl perl-doc
 
         export L10N_TMP="$(mktemp -d -p /tmp l10n-tmp-XXXXXX)"
         echo L10N_TMP="$L10N_TMP" >> ${{ env.FORGEJO_ENV }}

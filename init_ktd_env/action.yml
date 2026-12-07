@@ -18,10 +18,11 @@ runs:
             curl \
             file \
             git \
+            libmodern-perl-perl \
             perl \
             perl-doc
 
-        cpan -i Modern::Perl IPC::Cmd
+        cpan -v
 
         export HELPER_SCRIPT="$(mktemp -d -p /tmp helper-script-XXXXXX)"
         echo HELPER_SCRIPT="$HELPER_SCRIPT" >> ${{ env.FORGEJO_ENV }}

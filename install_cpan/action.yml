@@ -18,7 +18,8 @@ runs:
             cpanminus \
             curl \
             file \
+            libmodern-perl-perl \
             perl \
             perl-doc
 
-        cpan -i Modern::Perl
+        cpan -v
